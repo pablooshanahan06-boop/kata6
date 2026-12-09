@@ -14,8 +14,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 public final class SqliteBookRepository implements BookRepository {
-    private static final String SELECT_ALL = "SELECT id, title, author, year, pages FROM books ORDER BY year, id";
-    private static final String SELECT_SINCE = "SELECT id, title, author, year, pages FROM books WHERE year >= ? ORDER BY year, id";
+    private static final String SELECT_ALL = "SELECT id, title, author, year, pages FROM books ORDER BY year DESC, id";
+    private static final String SELECT_SINCE = "SELECT id, title, author, year, pages FROM books WHERE year >= ? ORDER BY year DESC, id";
 
     private final Path database;
 

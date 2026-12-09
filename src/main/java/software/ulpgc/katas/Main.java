@@ -13,7 +13,7 @@ import java.nio.file.Path;
 public final class Main {
     private static final Path DATABASE = Path.of("db", "library.db");
     private static final Path CSV_FILE = Path.of("data", "books.csv");
-    private static final int DEFAULT_SINCE_YEAR = 1950;
+    private static final int DEFAULT_SINCE_YEAR = 1980;
 
     public static void main(String[] args) {
         int exitCode = run(args);

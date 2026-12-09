@@ -15,7 +15,7 @@ import java.util.stream.Stream;
 
 public final class CsvBookRepository implements BookRepository {
     private static final String SEPARATOR = ";";
-    private static final Comparator<Book> BY_YEAR_THEN_ID = Comparator.comparingInt(Book::year).thenComparingInt(Book::id);
+    private static final Comparator<Book> NEWEST_FIRST = Comparator.comparingInt(Book::year).reversed().thenComparingInt(Book::id);
 
     private final Path file;
 
@@ -33,7 +33,7 @@ public final class CsvBookRepository implements BookRepository {
             return lines.skip(1)
                     .filter(line -> !line.isBlank())
                     .map(this::bookFrom)
-                    .sorted(BY_YEAR_THEN_ID)
+                    .sorted(NEWEST_FIRST)
                     .toList();
         } catch (IOException e) {
             String reason = e instanceof NoSuchFileException ? "file not found" : e.getMessage();

@@ -16,4 +16,6 @@ INSERT INTO books (id, title, author, year, pages) VALUES
     (5, 'Cien años de soledad', 'Gabriel García Márquez', 1967, 471),
     (6, 'The Left Hand of Darkness', 'Ursula K. Le Guin', 1969, 304),
     (7, 'The Name of the Rose', 'Umberto Eco', 1980, 512),
-    (8, 'La sombra del viento', 'Carlos Ruiz Zafón', 2001, 565);
+    (8, 'La sombra del viento', 'Carlos Ruiz Zafón', 2001, 565),
+    (9, 'Neuromancer', 'William Gibson', 1984, 271),
+    (10, 'The Road', 'Cormac McCarthy', 2006, 287);

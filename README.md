@@ -199,4 +199,4 @@ El repositorio incluye todo lo necesario: `pom.xml`, `src`, `db/library.db`, `db
 
 ## Vídeo Explicativo
 
-[Ver vídeo explicativo de la Kata 6](ENLACE_VIDEO_DRIVE)
+[Ver vídeo explicativo de la Kata 6](https://drive.google.com/file/d/1wE6ElhJ_8qGsYkMUgj7QjjfGDJnOW7be/view?usp=sharing)
